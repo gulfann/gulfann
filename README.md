@@ -14,7 +14,6 @@
 - I take raw data through cleaning, querying, and dashboards to clear, actionable recommendations
 - Built a 5-agent n8n workflow that automates competitive analysis for Wayfair's rug category
 - Background in IoT and machine learning, which gives me a hands-on, problem-solving approach to data
-- I like digging past the surface numbers to find the *why* behind the data
 - Currently learning through WorldQuant University's Data Science Lab
 - Looking for an entry-level Data Analyst role where I can turn data into decisions
 - Based in Bangalore, India
