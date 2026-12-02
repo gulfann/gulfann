@@ -2,22 +2,21 @@
 <h3 align="center">Data Analyst | Turning raw data into business insights with SQL, Python & Power BI</h3>
 
 <p align="center">
-  <a href="https://www.datascienceportfol.io/gulfanjkhan"><img src="https://img.shields.io/badge/Portfolio-2E86AB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/gulfan-j-khan-0228a3243"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.kaggle.com/gulfan"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gulfanjkhan@gmail.com">
-  
 </p>
 
 ---
 
 ### About Me
 
-- Computer Science graduate with hands-on experience in **SQL, Power BI, Python, and Excel**
-- I build end-to-end analytics pipelines — from data cleaning and database querying to interactive dashboards
+- Computer Science graduate and aspiring **Data Analyst** working with **SQL, Power BI, Python, and Excel**
+- I take raw data through cleaning, querying, and dashboards to clear, actionable recommendations
+- Built a 5-agent n8n workflow that automates competitive analysis for Wayfair's rug category
+- Background in IoT and machine learning, which gives me a hands-on, problem-solving approach to data
 - I like digging past the surface numbers to find the *why* behind the data
-- Currently sharpening my SQL problem-solving on LeetCode and expanding my project portfolio
-- Looking for an entry-level **Data Analyst** role where I can turn data into decisions
+- Currently learning through WorldQuant University's Data Science Lab
+- Looking for an entry-level Data Analyst role where I can turn data into decisions
 - Based in Bangalore, India
 
 ---
@@ -34,8 +33,6 @@
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" />
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  
-  
 </p>
 
 ---
@@ -54,17 +51,18 @@
 </ul>
 
 ####  [Customer Shopping Behavior Analysis](https://github.com/gulfann/customer_behavior_analysis)
-Analyzed 3,900 retail transactions to uncover customer segments, spending patterns, and purchase drivers.
+Segmentation and revenue analysis of 3,900 retail transactions to understand customer groups, spending patterns, and subscription impact.
 `Python` `PostgreSQL` `Power BI`
-- Segmented customers into Loyal (3,116), Returning (701), and New (83) groups
+- Segmented customers via PostgreSQL into Loyal, Returning, and New groups
 - Built an interactive Power BI dashboard visualizing revenue trends across demographics and subscription status
-- Found non-subscribers generated $170K in revenue vs. $63K from subscribers, informing loyalty recommendations
+- Compared subscriber and non-subscriber revenue to recommend subscription incentives
 
 ####  [Superstore Sales Analysis](https://github.com/gulfann/Superstore-Sales-Analysis)
-Processed 9,994 sales records across a full Python → SQL → Power BI pipeline to identify regional revenue and profitability patterns.
+Regional revenue and profitability analysis of 9,994 sales records across a full Python → SQL → Power BI pipeline.
 `Python` `PostgreSQL` `Power BI`
-- Found discounts exceeding 30% reduced profitability by 15%
-- Delivered recommendations projected to increase revenue by 8% and profit margins by 6%
+- Built interactive Power BI dashboards to identify regional revenue and profitability patterns
+- Found that heavy discounting reduced profitability
+- Recommended cutting high-risk discount tiers
 
 ####  [Employee Attrition Analysis](https://github.com/gulfann/HR-Analytics-EDA)
 Analyzed HR data in Python to uncover a 23.81% overall turnover rate and its key drivers.
@@ -83,8 +81,9 @@ Analyzed HR data in Python to uncover a 23.81% overall turnover rate and its key
 
 ---
 
-### Certifications
+### Courses and Trainings
 
+- **WorldQuant University** – Data Science Lab (In Progress — Expected Mar 2027)
 - **PwC Switzerland** – Power BI Job Simulation
 - **IBM SkillsBuild** – Data Fundamentals
 - **Microsoft & LinkedIn** – Career Essentials in Data Analysis
