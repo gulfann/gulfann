@@ -64,21 +64,6 @@ Regional revenue and profitability analysis of 9,994 sales records across a full
 - Found that heavy discounting reduced profitability
 - Recommended cutting high-risk discount tiers
 
-####  [Employee Attrition Analysis](https://github.com/gulfann/HR-Analytics-EDA)
-Analyzed HR data in Python to uncover a 23.81% overall turnover rate and its key drivers.
-`Python` `Pandas` `Seaborn` `Plotly`
-- Compared attrition across departments (15%–29%), salary bands, and tenure
-- Found job satisfaction as the strongest predictor of attrition (correlation of –0.39)
-
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gulfann&hide_border=true" />
-</p>
-
 ---
 
 ### Courses and Trainings
